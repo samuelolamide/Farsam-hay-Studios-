@@ -1,0 +1,23 @@
+# OS and editor noise
+Thumbs.db
+Desktop.ini
+.DS_Store
+nul
+
+# Archives and deploy bundles
+*.zip
+
+# Vercel local state and secrets
+.vercel/
+site/.vercel/
+.env
+.env.local
+.env.*.local
+
+# Dependencies and caches
+node_modules/
+__pycache__/
+.venv/
+
+# Duplicate extraction of the original archive
+extracted-winrar/
