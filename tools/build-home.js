@@ -27,8 +27,6 @@ function statusLine() {
    HOME
    ===================================================================== */
 function homePage() {
-  const featured = projects.filter((p) => p.featured);
-  const rest = projects.filter((p) => !p.featured).slice(0, 4);
 
   return (
     head({
@@ -101,8 +99,7 @@ function homePage() {
         </div>
       </div>
       <div class="work-grid">
-        ${featured.map((p) => projectCard(p, true)).join("")}
-        ${rest.map((p) => projectCard(p)).join("")}
+        ${projects.map((p, i) => projectCard(p, i === 0)).join("")}
       </div>
     </div>
   </section>
